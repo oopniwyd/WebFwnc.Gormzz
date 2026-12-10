@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Earth Globe - Code Matrix</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<canvas id="globe" aria-label="Interactive Earth Globe"></canvas>
+
+<div class="hud">
+  <div>
+    <div class="title">// earth.render()</div>
+    <div class="hint" id="hudHint">Drag to rotate • Green country borders & blue ocean • Click any country</div>
+  </div>
+  <div class="btns">
+    <button id="toggle" type="button">Pause</button>
+    <button id="settingsBtn" type="button" dir="rtl" aria-expanded="false" aria-controls="panel">⚙ الإعدادات</button>
+  </div>
+</div>
+
+<div id="panel" dir="rtl" role="dialog" aria-label="إعدادات خريطة الدول">
+  <div class="row head">
+    <h2>// settings.map</h2>
+    <div class="row">
+      <button id="resetZoom" type="button" title="إعادة ضبط تكبير الخريطة">إعادة التكبير</button>
+      <button class="close" id="closePanel" type="button" aria-label="إغلاق لوحة الإعدادات">إغلاق ✕</button>
+    </div>
+  </div>
+  <div class="row">
+    <input type="search" id="search" aria-label="ابحث باسم الدولة بالإنجليزية" placeholder="ابحث باسم الدولة بالإنجليزية، مثل: Egypt">
+  </div>
+  <div id="info" aria-live="polite">اختر دولة من الخريطة 3D لتدوير الكوكب نحوها (اسحب للتدوير والتكبير بعجلة الفأرة).</div>
+  <div id="mapwrap"></div>
+  <div id="status" aria-live="polite">جارٍ تحميل بيانات الدول...</div>
+</div>
+
+<script src="./world-atlas-data.js"></script>
+<script src="./app.js"></script>
+
+</body>
+</html>
