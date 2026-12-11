@@ -80,7 +80,7 @@ input[type=search] {
 #mapwrap {
   flex: 1;
   min-height: 220px;
-  border: 1px solid var(--line);b
+  border: 1px solid var(--line);
   background: #02111d;
   position: relative;
   overflow: hidden;
@@ -88,4 +88,4 @@ input[type=search] {
 #mapwrap canvas { width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
 #mapwrap canvas.dragging { cursor: grabbing; }
 #info { font-size: 13px; min-height: 40px; color: var(--hi); line-height: 1.6; }
-#status { font-size: 12px; opacity: 0.6; }cccb
+#status { font-size: 12px; opacity: 0.6; }
